@@ -7,5 +7,5 @@
 ### Get Domain name by entering IP.
 ### Get Informations like carrier provider,country,state by entering mobile number.
 
-!(https://github.com/user-attachments/assets/301e189f-07de-4d6f-a050-7d95a090a0b1)
+![1](https://github.com/user-attachments/assets/301e189f-07de-4d6f-a050-7d95a090a0b1)
 
